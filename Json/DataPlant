@@ -1,0 +1,202 @@
+[
+  {
+    "id": "PLANT-001",
+    "name": "Cây Kim Tiền",
+    "scientific_name": "Zamioculcas zamiifolia",
+    "category": "Cây phong thủy",
+    "price": 150000,
+    "stock": 45,
+    "description": "Loài cây biểu tượng cho sự may mắn, tài lộc, rất phù hợp để bàn làm việc.",
+    "image_url": "https://loremflickr.com/400/400/zamioculcas"
+  },
+  {
+    "id": "PLANT-002",
+    "name": "Cây Lưỡi Hổ",
+    "scientific_name": "Sansevieria trifasciata",
+    "category": "Cây lọc không khí",
+    "price": 120000,
+    "stock": 60,
+    "description": "Có khả năng lọc độc tố trong không khí, sinh trưởng tốt ngay cả khi ít được chăm sóc.",
+    "image_url": "https://loremflickr.com/400/400/sansevieria"
+  },
+  {
+    "id": "PLANT-003",
+    "name": "Cây Bàng Singapore",
+    "scientific_name": "Ficus lyrata",
+    "category": "Cây nội thất lớn",
+    "price": 450000,
+    "stock": 15,
+    "description": "Lá to, xanh mướt, mang lại vẻ đẹp hiện đại và sang trọng cho phòng khách.",
+    "image_url": "https://loremflickr.com/400/400/ficus"
+  },
+  {
+    "id": "PLANT-004",
+    "name": "Cây Trầu Bà",
+    "scientific_name": "Epipremnum aureum",
+    "category": "Cây dây leo",
+    "price": 80000,
+    "stock": 100,
+    "description": "Dễ trồng, có thể trồng trong đất hoặc thủy sinh, giúp làm sạch không khí.",
+    "image_url": "https://loremflickr.com/400/400/pothos"
+  },
+  {
+    "id": "PLANT-005",
+    "name": "Cây Kim Ngân",
+    "scientific_name": "Pachira aquatica",
+    "category": "Cây phong thủy",
+    "price": 180000,
+    "stock": 35,
+    "description": "Thân bện xoắn độc đáo, mang ý nghĩa thu hút tiền tài, thịnh vượng.",
+    "image_url": "https://loremflickr.com/400/400/pachira"
+  },
+  {
+    "id": "PLANT-006",
+    "name": "Cây Lan Ý",
+    "scientific_name": "Spathiphyllum",
+    "category": "Cây có hoa",
+    "price": 160000,
+    "stock": 40,
+    "description": "Hoa trắng thanh tao, làm dịu không gian và có khả năng lọc bụi bẩn tốt.",
+    "image_url": "https://loremflickr.com/400/400/spathiphyllum"
+  },
+  {
+    "id": "PLANT-007",
+    "name": "Cây Thiết Mộc Lan",
+    "scientific_name": "Dracaena fragrans",
+    "category": "Cây nội thất lớn",
+    "price": 550000,
+    "stock": 12,
+    "description": "Cây thân gỗ lớn, sức sống bền bỉ, thích hợp đặt ở hành lang hoặc góc phòng.",
+    "image_url": "https://loremflickr.com/400/400/dracaena"
+  },
+  {
+    "id": "PLANT-008",
+    "name": "Cây Hạnh Phúc",
+    "scientific_name": "Radermachera sinica",
+    "category": "Cây để bàn",
+    "price": 220000,
+    "stock": 25,
+    "description": "Tán lá xum xuê, xanh bóng, biểu tượng cho sự sum vầy và đầm ấm.",
+    "image_url": "https://loremflickr.com/400/400/radermachera"
+  },
+  {
+    "id": "PLANT-009",
+    "name": "Cây Ngũ Gia Bì",
+    "scientific_name": "Schefflera heptaphylla",
+    "category": "Cây thảo mộc",
+    "price": 140000,
+    "stock": 30,
+    "description": "Có mùi hương thoang thoảng giúp xua đuổi muỗi và côn trùng hiệu quả.",
+    "image_url": "https://loremflickr.com/400/400/schefflera"
+  },
+  {
+    "id": "PLANT-010",
+    "name": "Cây Sen Đá",
+    "scientific_name": "Succulent",
+    "category": "Cây sen đá - xương rồng",
+    "price": 50000,
+    "stock": 150,
+    "description": "Nhỏ nhắn, xinh xắn với nhiều kiểu dáng, tượng trưng cho sức sống mãnh liệt.",
+    "image_url": "https://loremflickr.com/400/400/succulent"
+  },
+  {
+    "id": "PLANT-011",
+    "name": "Cây Xương Rồng Tai Thỏ",
+    "scientific_name": "Opuntia microdasys",
+    "category": "Cây sen đá - xương rồng",
+    "price": 85000,
+    "stock": 80,
+    "description": "Hình dáng giống tai thỏ ngộ nghĩnh, rất được giới trẻ ưa chuộng.",
+    "image_url": "https://loremflickr.com/400/400/cactus"
+  },
+  {
+    "id": "PLANT-012",
+    "name": "Cây Đuôi Công",
+    "scientific_name": "Calathea makoyana",
+    "category": "Cây cảnh lá",
+    "price": 170000,
+    "stock": 20,
+    "description": "Lá có hoa văn rực rỡ như đuôi chim công, mang lại vẻ đẹp sinh động.",
+    "image_url": "https://loremflickr.com/400/400/calathea"
+  },
+  {
+    "id": "PLANT-013",
+    "name": "Cây Vạn Lộc",
+    "scientific_name": "Aglaonema rotundum",
+    "category": "Cây phong thủy",
+    "price": 130000,
+    "stock": 42,
+    "description": "Lá màu đỏ hồng bắt mắt, mang thông điệp về sự phát tài, phát lộc.",
+    "image_url": "https://loremflickr.com/400/400/aglaonema"
+  },
+  {
+    "id": "PLANT-014",
+    "name": "Cây Hồng Môn",
+    "scientific_name": "Anthurium andraeanum",
+    "category": "Cây có hoa",
+    "price": 165000,
+    "stock": 35,
+    "description": "Hoa hình trái tim màu đỏ tươi rực rỡ, tượng trưng cho tình yêu và sự nhiệt huyết.",
+    "image_url": "https://loremflickr.com/400/400/anthurium"
+  },
+  {
+    "id": "PLANT-015",
+    "name": "Cây Ngọc Ngân",
+    "scientific_name": "Aglaonema costatum",
+    "category": "Cây để bàn",
+    "price": 125000,
+    "stock": 50,
+    "description": "Lá có màu xanh và trắng đan xen thanh lịch, còn được gọi là cây tình yêu.",
+    "image_url": "https://loremflickr.com/400/400/houseplant"
+  },
+  {
+    "id": "PLANT-016",
+    "name": "Cây Đa Búp Đỏ",
+    "scientific_name": "Ficus elastica",
+    "category": "Cây nội thất",
+    "price": 250000,
+    "stock": 18,
+    "description": "Búp non màu đỏ, lá xanh đậm và bóng, mang lại vẻ đẹp mạnh mẽ.",
+    "image_url": "https://loremflickr.com/400/400/rubberplant"
+  },
+  {
+    "id": "PLANT-017",
+    "name": "Cây Cẩm Nhung",
+    "scientific_name": "Fittonia",
+    "category": "Cây để bàn",
+    "price": 60000,
+    "stock": 90,
+    "description": "Lá nhỏ có gân màu trắng hoặc đỏ đan chéo rất đẹp mắt.",
+    "image_url": "https://loremflickr.com/400/400/fittonia"
+  },
+  {
+    "id": "PLANT-018",
+    "name": "Cây Trạng Nguyên",
+    "scientific_name": "Euphorbia pulcherrima",
+    "category": "Cây có hoa",
+    "price": 145000,
+    "stock": 22,
+    "description": "Nổi bật với những chiếc lá bắc màu đỏ rực vào mùa đông, tượng trưng cho sự đỗ đạt.",
+    "image_url": "https://loremflickr.com/400/400/poinsettia"
+  },
+  {
+    "id": "PLANT-019",
+    "name": "Cây Tùng Bồng Lai",
+    "scientific_name": "Podocarpus macrophyllus",
+    "category": "Cây bonsai",
+    "price": 280000,
+    "stock": 10,
+    "description": "Mang dáng dấp của cây cổ thụ thu nhỏ, tượng trưng cho sức khỏe và trường thọ.",
+    "image_url": "https://loremflickr.com/400/400/bonsai"
+  },
+  {
+    "id": "PLANT-020",
+    "name": "Cây Phát Tài Núi",
+    "scientific_name": "Dracaena marginata",
+    "category": "Cây nội thất lớn",
+    "price": 600000,
+    "stock": 8,
+    "description": "Thân cây uốn lượn tự nhiên, lá mọc xòe trên đỉnh tạo không gian sinh thái hoang dã.",
+    "image_url": "https://loremflickr.com/400/400/tree"
+  }
+]
