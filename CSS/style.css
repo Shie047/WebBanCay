@@ -1,0 +1,186 @@
+/*==================================== Style ======================================*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+  
+ 
+}
+button, input, textarea, select{
+    font: inherit;   /* ép form elements kế thừa font từ cha, đúng như CSS "bình thường" */
+}
+body{
+    background-color: #F5F7EF;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+/*==================================== Header ======================================*/
+/* Header */
+.header{
+    width: 100%; 
+    padding: 16px 16px;
+}
+.header .container{
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(8px, 2vw, 16px);
+    flex-wrap: wrap;
+  
+}
+
+/* Logo */
+.logo{
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: clamp(150px, 20vw,260px);
+    
+    height: auto;
+    object-fit: contain;
+}
+
+/* Nav search */
+.search-box{
+    flex: 2 1 auto;
+    min-width: 0;
+    max-width: clamp(200px, 30vw, 346px);
+    padding:  clamp(8px, 1.4vw, 16px);
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    border: 1px solid rgba(45, 44, 44, 0.3);
+    border-radius: 1rem;
+}
+.search-box input{
+    flex: 1;
+    min-width: 0;
+    color: rgba(45, 44, 44, 0.8);
+    font-size: clamp(0.9rem, 1.6vw, 1.5rem);
+    font-weight: 500;
+
+    border: none;
+    outline: none;
+}
+.search-btn{
+    width: 10%;
+    max-width: clamp(18px, 2.2vw, 32px);
+    min-width: 18px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+.search-btn img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Button action */
+.header-action{
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: clamp(160px, 25vw, 379px);
+    padding: clamp(6px, 1vw, 12px) clamp(4px, 0.8vw, 8px);
+
+    color: rgba(45, 44, 44, 0.8);
+    font-size: clamp(0.9rem, 1.6vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(4px, 1vw, 8px);
+}
+
+.header-action .login-btn{
+    flex: 0 1 auto;
+    min-width: 0;
+    
+    border: none;
+    padding: clamp(6px, 1vw, 12px) clamp(4px, 0.8vw, 8px);
+    background: transparent;
+
+    cursor: pointer;
+    color: rgba(45, 44, 44, 0.8);
+    font-size: inherit;
+
+}
+
+.header-action .cart-btn{
+    flex: 0 1 auto;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(4px, 1vw, 8px);
+    padding: clamp(6px, 1vw, 12px) clamp(4px, 0.8vw, 8px);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: inherit;
+}
+.cart-text{
+    height: 100%;
+    color: rgba(45, 44, 44, 0.8);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cart-btn img{
+    width: 100%;
+    max-width: clamp(18px, 2.6vw, 56px);
+    min-width: 18px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+/* ============ Khi hết chỗ co, cho search-box xuống hàng riêng ============ */
+@media (max-width: 700px){
+    .header .container{
+        justify-content: center;
+    }
+    .logo{
+        max-width: none;
+        flex: 0 1 auto;
+    }
+    .header-action{
+        max-width: none;
+        flex: 0 1 auto;
+        justify-content: flex-end;
+    }
+    .search-box{
+        order: 3;
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+ 
+@media (max-width: 420px){
+    .cart-text{
+        display: none; /* chỉ giữ icon giỏ hàng cho màn hình rất nhỏ */
+    }
+}
+
+
+
+/*==================================== Header ======================================*/
+/* Footer */
+.footer
