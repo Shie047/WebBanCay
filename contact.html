@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Iceland&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="header"></div>
+    <!-- ===================== Order page ===================== -->
+    <div class="page-wrap">
+      <div class="breadcrumb">
+        <a href="#">Trang chủ</a>
+        <span class="sep">&gt;</span>
+        <span class="current">Đặt hàng</span>
+      </div>
+
+      <h1 class="page-title">Đặt hàng 🌿</h1>
+      <p class="page-subtitle">
+        Vui lòng nhập thông tin để chúng tôi giao cây đến bạn
+      </p>
+
+      <div class="order-grid">
+        <!-- Sản phẩm đặt mua -->
+        <div class="card">
+          <div class="card-header">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"
+              />
+            </svg>
+            Sản phẩm đặt mua
+          </div>
+
+          <div class="product-list">
+            <div class="product-item">
+              <div class="product-thumb"><img src="./assets/images/products/picture products best-selling/Sen đá phật bà.png"></div>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <span class="product-name">Sen đá phật bà</span>
+                  <button class="remove-btn" aria-label="Xóa sản phẩm">
+                    <img src="./assets/images/icons/back.svg" alt="">
+                  </button>
+                </div>
+                <div class="product-price">89.000đ</div>
+                <div class="product-bottom-row">
+                  <div class="qty-label">
+                    Số lượng:
+                    <div class="qty-control">
+                      <button type="button" aria-label="Giảm">-</button>
+                      <span>2</span>
+                      <button type="button" aria-label="Tăng">+</button>
+                    </div>
+                  </div>
+                  <div class="subtotal-block">
+                    Thành tiền:<br />
+                    <span class="subtotal-value">178.000đ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-thumb"><img src="./assets/images/products/picture products best-selling/Xương rồng tròn.png" ></div>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <span class="product-name">Xương rồng tròn</span>
+                  <button class="remove-btn" aria-label="Xóa sản phẩm">
+                    <img src="./assets/images/icons/back.svg" >
+                  </button>
+                </div>
+                <div class="product-price">69.000đ</div>
+                <div class="product-bottom-row">
+                  <div class="qty-label">
+                    Số lượng:
+                    <div class="qty-control">
+                      <button type="button" aria-label="Giảm">-</button>
+                      <span>1</span>
+                      <button type="button" aria-label="Tăng">+</button>
+                    </div>
+                  </div>
+                  <div class="subtotal-block">
+                    Thành tiền:<br />
+                    <span class="subtotal-value">69.000đ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-thumb"><img src="./assets/images/products/picture products best-selling/Cây kim tiền.png"></div>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <span class="product-name">Cây kim tiền</span>
+                  <button class="remove-btn" aria-label="Xóa sản phẩm">
+                    <img src="./assets/images/icons/back.svg">
+                  </button>
+                </div>
+                <div class="product-price">189.000đ</div>
+                <div class="product-bottom-row">
+                  <div class="qty-label">
+                    Số lượng:
+                    <div class="qty-control">
+                      <button type="button" aria-label="Giảm">-</button>
+                      <span>1</span>
+                      <button type="button" aria-label="Tăng">+</button>
+                    </div>
+                  </div>
+                  <div class="subtotal-block">
+                    Thành tiền:<br />
+                    <span class="subtotal-value">189.000đ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-summary">
+            <div class="summary-row">
+              <span>Tạm tính</span><span>436.000đ</span>
+            </div>
+            <div class="summary-row">
+              <span>Phí vận chuyển</span><span>30.000đ</span>
+            </div>
+            <div class="summary-row total">
+              <span>Tổng cộng</span><span>466.000đ</span>
+            </div>
+          </div>
+
+          <div class="secure-note">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M9 12l2 2 4-4" />
+              <path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-4z" />
+            </svg>
+            Thông tin của bạn được bảo mật và chỉ dùng để xử lý đơn hàng.
+          </div>
+        </div>
+
+        <!-- Thông tin nhận hàng -->
+        <div class="card">
+          <div class="card-header">
+            <img src="./assets/images/icons/icon user.svg">
+            Thông tin nhận hàng
+          </div>
+
+          <form onsubmit="return false;">
+            <div class="form-grid">
+              <div class="field">
+                <label>Họ và tên <span class="req">*</span></label>
+                <input
+                  type="text"
+                  placeholder="Nhập họ và tên của bạn"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label>Số điện thoại <span class="req">*</span></label>
+                <input type="tel" placeholder="Nhập số điện thoại" required />
+              </div>
+              <div class="field full">
+                <label>Email <span class="req">*</span></label>
+                <input type="email" placeholder="Nhập email của bạn" required />
+              </div>
+              <div class="field full">
+                <label>Địa chỉ nhận hàng <span class="req">*</span></label>
+                <textarea
+                  placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố"
+                  required
+                ></textarea>
+              </div>
+              <div class="field full">
+                <label>Ghi chú đơn hàng</label>
+                <textarea
+                  placeholder="Ví dụ: Giao vào buổi sáng, liên hệ trước khi giao,..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="delivery-note">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="1" y="3" width="15" height="13" rx="2" />
+                <path d="M16 8h4l3 3v5h-7V8z" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+              <div>
+                <strong>Thời gian giao hàng dự kiến</strong>
+                <span
+                  >Từ 1–3 ngày làm việc (Không tính Chủ Nhật và ngày lễ)</span
+                >
+              </div>
+            </div>
+
+            <button type="submit" class="confirm-btn">
+              <img src="./assets/images/icons/icon give up.svg" alt="">
+              Xác nhận đặt hàng
+            </button>
+            <p class="confirm-note">
+              Khi nhấn xác nhận, đơn hàng sẽ được gửi đến email của chúng tôi.
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Trust features -->
+      <div class="trust-features">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <img src="./assets/images/icons/icon chất lượng.svg">
+          </div>
+          <div>
+            <div class="trust-text-title">Cây xanh chất lượng</div>
+            <div class="trust-text-desc">Cam kết cây khỏe mạnh</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <img src="./assets/images/icons/icon giao hàng.svg">
+          </div>
+          <div>
+            <div class="trust-text-title">Giao hàng tận nơi</div>
+            <div class="trust-text-desc">Giao nhanh toàn quốc</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <img src="./assets/images/icons/icons clock.svg" >
+          </div>
+          <div>
+            <div class="trust-text-title">Đổi trả dễ dàng</div>
+            <div class="trust-text-desc">Hỗ trợ đổi trả trong 7 ngày</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <div>
+            <div class="trust-text-title">Thanh toán an toàn</div>
+            <div class="trust-text-desc">Thông tin được bảo mật</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="footer"></div>
+    <script>
+        fetch("page/header.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+
+        fetch("page/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+  </body>
+</html>
