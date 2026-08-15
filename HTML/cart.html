@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Cây xanh cho cuộc sống</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="../CSS/cart.css">
+</head>
+<body>
+    <div id="header-container"></div>
+
+    <main class="cart-page-wrapper">
+        <div class="breadcrumb">Trang chủ > Giỏ hàng</div>
+        
+        <h1 class="cart-title">Giỏ hàng đã lưu</h1>
+        <p class="cart-subtitle">Danh sách các sản phẩm bạn đang quan tâm.</p>
+
+        <div class="free-shipping-banner">
+            <div class="check-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div class="banner-text">
+                <strong>Bạn được miễn phí vận chuyển!</strong>
+                <span>Khi quyết định mua, đơn hàng của bạn đủ điều kiện nhận miễn phí vận chuyển</span>
+            </div>
+        </div>
+
+        <div class="cart-layout">
+            <div class="cart-list-section">
+                <div class="cart-header-row">
+                    <div class="col-product">Sản phẩm</div>
+                    <div class="col-price">Đơn giá</div>
+                    <div class="col-qty">Số lượng</div>
+                    <div class="col-buy">Mua hàng</div>
+                    <div class="col-action">Xóa</div>
+                </div>
+                <div id="cart-items-container">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+    <script src="../JS/index.js"></script>
+    <script src="../JS/cart.js"></script>
+</body>
+</html>
