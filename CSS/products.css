@@ -1,0 +1,261 @@
+.products-page-wrapper {
+    padding: 32px 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+    background: #F5F7EF;
+}
+
+.breadcrumb {
+    font-size: 16px;
+    color: rgba(45, 44, 44, 0.8);
+    margin-bottom: 16px;
+}
+
+.breadcrumb span {
+    color: #2E6213;
+    font-weight: 500;
+}
+
+.page-header {
+    margin-bottom: 32px;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #2E6213;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    font-size: 16px;
+    color: rgba(45, 44, 44, 0.8);
+}
+
+.products-layout {
+    display: grid;
+    grid-template-columns: 1fr 315px;
+    gap: 32px;
+    align-items: start;
+}
+
+.main-products {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.product-category-section {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    color: #5BA503;
+    font-weight: 600;
+}
+
+.product-list-scroll {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.product-list-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.product-list-scroll .product-card {
+    min-width: 250px;
+    flex: 0 0 auto;
+}
+
+.sidebar-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.filter-box {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.filter-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-filter {
+    background: #E9F1D7;
+    border-radius: 12px;
+    width: 46px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.filter-header h2 {
+    font-size: 24px;
+    color: #2E6213;
+    font-weight: 600;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter-group h3 {
+    font-size: 20px;
+    color: rgba(45, 44, 44, 0.8);
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: rgba(45, 44, 44, 0.8);
+    cursor: pointer;
+}
+
+.filter-divider {
+    border: 0;
+    border-top: 1px solid rgba(45, 44, 44, 0.2);
+}
+
+.filter-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.btn-search-filter, .btn-clear-filter {
+    width: 100%;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn-search-filter {
+    background: #3A591C;
+    color: #FFFFFF;
+    border: none;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.btn-clear-filter {
+    background: #FFFFFF;
+    color: #3A591C;
+    border: 1px solid #3A591C;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.btn-search-filter:hover { background: #2E6213; }
+.btn-clear-filter:hover { background: #f0f0f0; }
+
+.promo-banner {
+    background: url('../Img/promo-bg.png') center/cover;
+    background-color: #E9F1D7;
+    border: 1px solid rgba(91, 165, 3, 0.7);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.promo-small {
+    font-size: 16px;
+    color: rgba(45, 44, 44, 0.8);
+    font-weight: 500;
+}
+
+.promo-large {
+    font-size: 48px;
+    color: rgba(45, 44, 44, 0.8);
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.promo-desc {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.promo-code {
+    background: #3A591C;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 24px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.policy-list {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.policy-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(91, 165, 3, 0.3);
+}
+
+.policy-item:last-child {
+    border-bottom: none;
+}
+
+.policy-icon {
+    background: rgba(233, 241, 215, 0.7);
+    width: 40px;
+    height: 40px;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.policy-item p {
+    font-size: 14px;
+    color: #5BA503;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+@media screen and (max-width: 992px) {
+    .products-layout {
+        grid-template-columns: 1fr;
+    }
+}

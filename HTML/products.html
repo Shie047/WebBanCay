@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm - GreenLife</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="../CSS/products.css">
+</head>
+<body>
+    <div id="header-container"></div>
+
+    <main class="products-page-wrapper">
+        <div class="breadcrumb">Trang chủ > <span>Sản phẩm</span></div>
+        
+        <div class="page-header">
+            <h1 class="page-title">Sản phẩm</h1>
+            <p class="page-subtitle">Khám phá những loại cây chất lượng, mang thiên nhiên vào không gian sống của bạn</p>
+        </div>
+
+        <div class="products-layout">
+            <div class="main-products" id="product-sections-container">
+            </div>
+
+            <aside class="sidebar-filter">
+                <div class="filter-box">
+                    <div class="filter-header">
+                        <div class="icon-filter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 6H20M6 12H18M8 18H16" stroke="#2E6213" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h2>Bộ lọc sản phẩm</h2>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>Loại Cây</h3>
+                        <label class="radio-label"><input type="radio" name="category" value="all" checked> <span>Tất cả</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Cây phong thủy"> <span>Cây phong thủy</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Cây để bàn"> <span>Cây để bàn</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Cây trong nhà"> <span>Cây trong nhà</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Cây ngoài trời"> <span>Cây ngoài trời</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Sen đá & xương rồng"> <span>Sen đá & xương rồng</span></label>
+                        <label class="radio-label"><input type="radio" name="category" value="Cây treo"> <span>Cây treo</span></label>
+                    </div>
+
+                    <hr class="filter-divider">
+
+                    <div class="filter-group">
+                        <h3>Giá tiền</h3>
+                        <label class="radio-label"><input type="radio" name="price" value="all" checked> <span>Tất cả mức giá</span></label>
+                        <label class="radio-label"><input type="radio" name="price" value="0-100000"> <span>Dưới 100.000đ</span></label>
+                        <label class="radio-label"><input type="radio" name="price" value="100000-150000"> <span>100.000đ - 150.000đ</span></label>
+                        <label class="radio-label"><input type="radio" name="price" value="150000-200000"> <span>150.000đ - 200.000đ</span></label>
+                        <label class="radio-label"><input type="radio" name="price" value="200000-250000"> <span>200.000đ - 250.000đ</span></label>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button class="btn-search-filter" id="btn-apply-filter">Tìm kiếm</button>
+                        <button class="btn-clear-filter" id="btn-clear-filter">Xóa bộ lọc</button>
+                    </div>
+                </div>
+
+                <div class="promo-banner">
+                    <p class="promo-small">Giảm ngay</p>
+                    <h3 class="promo-large">10%</h3>
+                    <p class="promo-desc">cho đơn hàng đầu tiên</p>
+                    <div class="promo-code">Nhập mã: START001</div>
+                </div>
+
+                <div class="policy-list">
+                    <div class="policy-item">
+                        <p>Sản phẩm chất lượng<br>Đảm bảo cây khỏe mạnh</p>
+                    </div>
+                    <div class="policy-item">
+                        <p>Giao hàng tận nơi<br>Nhanh chóng, an toàn</p>
+                    </div>
+                    <div class="policy-item">
+                        <p>Đổi trả dễ dàng<br>Hỗ trợ đổi trả trong 7 ngày</p>
+                    </div>
+                    <div class="policy-item">
+                        <p>Hỗ trợ 24/7<br>Tư vấn chăm sóc cây tận tình</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="../JS/index.js"></script>
+    <script src="../JS/products.js"></script>
+</body>
+</html>
