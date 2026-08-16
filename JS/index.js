@@ -28,7 +28,7 @@
             headerContainer.innerHTML = `
                 <header class="header-top">
                     <div class="logo-area">
-                        <img src="../Img/logo.png" alt="Logo" class="logo-img">
+                        <img src="./Img/logo.png" alt="Logo" class="logo-img">
                         <div class="logo-text">Nhóm 3_BCN<br><span>Cây xanh cho cuộc sống</span></div>
                     </div>
                     <div class="search-bar-container" style="position: relative;">
@@ -48,7 +48,7 @@
                         <span class="divider">|</span>
                         <a href="cart.html" class="cart">
                             Giỏ hàng
-                            <img src="../Img/shop.png" alt="Cart" class="cart-icon">
+                            <img src="./Img/shop.png" alt="Cart" class="cart-icon">
                         </a>
                     </div>
                     <div class="menu-toggle" id="mobile-menu">Menu</div>
@@ -419,7 +419,7 @@
 
     const fetchPlantData = async () => {
         try {
-            const response = await fetch('../Json/DataPlant.json');
+            const response = await fetch('./Json/DataPlant.json');
             if (!response.ok) throw new Error('Error');
             globalPlantData = await response.json(); 
             
