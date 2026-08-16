@@ -1,9 +1,7 @@
-const jsonServer = require('json-server');
-const server = jsonServer.create();
-const router = jsonServer.router('db.json');
-const middlewares = jsonServer.defaults();
+const plants = require('../db.json').plants;
 
-server.use(middlewares);
-server.use(router);
-
-module.exports = server;
+module.exports = (req, res) => {
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.status(200).json(plants);
+};
