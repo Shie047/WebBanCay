@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/contact.css" />
+    <title>Đặt hàng | Nhóm 3_BCN</title>
+  </head>
+  <body>
+    <div id="header-container"></div>
+
+    <main class="page-wrap">
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a>
+        <span class="sep">&gt;</span>
+        <span class="current">Đặt hàng</span>
+      </div>
+
+      <h1 class="page-title">Đặt hàng</h1>
+      <p class="page-subtitle">
+        Vui lòng nhập thông tin để chúng tôi giao cây đến bạn
+      </p>
+
+      <div class="order-grid">
+        <section class="card" aria-labelledby="cart-heading">
+          <div class="card-header" id="cart-heading">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"
+              />
+            </svg>
+            Sản phẩm đặt mua
+          </div>
+
+          <div class="product-list"></div>
+
+          <div class="coupon-container" style="position: relative;">
+            <div class="coupon-box">
+              <input type="text" id="coupon-code" placeholder="Nhập mã giảm giá..." autocomplete="off" />
+              <button type="button" id="btn-apply-coupon">Áp dụng</button>
+            </div>
+            <div class="coupon-suggestions" id="coupon-suggestions"></div>
+          </div>
+          <div id="coupon-msg" class="coupon-msg"></div>
+
+          <div class="order-summary"></div>
+
+          <div class="secure-note">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M9 12l2 2 4-4" />
+              <path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-4z" />
+            </svg>
+            Thông tin của bạn được bảo mật và chỉ dùng để xử lý đơn hàng.
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="delivery-heading">
+          <div class="card-header" id="delivery-heading">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            Thông tin nhận hàng
+          </div>
+
+          <form id="checkout-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="fullname">Họ và tên <span class="req">*</span></label>
+                <input
+                  id="fullname"
+                  type="text"
+                  placeholder="Nhập họ và tên của bạn"
+                />
+              </div>
+              <div class="field">
+                <label for="phone">Số điện thoại <span class="req">*</span></label>
+                <input id="phone" type="tel" placeholder="Nhập số điện thoại" />
+              </div>
+              <div class="field full">
+                <label for="email">Email <span class="req">*</span></label>
+                <input id="email" type="email" placeholder="Nhập email của bạn" />
+              </div>
+              <div class="field full">
+                <div class="label-row">
+                  <label for="address">Địa chỉ nhận hàng <span class="req">*</span></label>
+                  <button type="button" id="btn-get-location" class="btn-location">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Sử dụng vị trí hiện tại
+                  </button>
+                </div>
+                <textarea
+                  id="address"
+                  placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố"
+                ></textarea>
+              </div>
+              <div class="field full">
+                <label for="note">Ghi chú đơn hàng</label>
+                <textarea
+                  id="note"
+                  placeholder="Ví dụ: Giao vào buổi sáng, liên hệ trước khi giao,..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="delivery-note">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <rect x="1" y="3" width="15" height="13" rx="2" />
+                <path d="M16 8h4l3 3v5h-7V8z" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+              <div>
+                <strong>Thời gian giao hàng dự kiến</strong>
+                <span>Từ 1–3 ngày làm việc (Không tính Chủ Nhật và ngày lễ)</span>
+              </div>
+            </div>
+
+            <button type="submit" class="confirm-btn">
+              Xác nhận đặt hàng
+            </button>
+            <p class="confirm-note">
+              Khi nhấn xác nhận, đơn hàng sẽ được gửi đến email của bạn.
+            </p>
+          </form>
+        </section>
+      </div>
+
+      <div class="trust-features">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          </div>
+          <div>
+            <div class="trust-text-title">Cây xanh chất lượng</div>
+            <div class="trust-text-desc">Cam kết cây khỏe mạnh</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"></rect><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <div>
+            <div class="trust-text-title">Giao hàng tận nơi</div>
+            <div class="trust-text-desc">Giao nhanh toàn quốc</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div>
+            <div class="trust-text-title">Đổi trả dễ dàng</div>
+            <div class="trust-text-desc">Hỗ trợ đổi trả trong 7 ngày</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <div>
+            <div class="trust-text-title">Thanh toán an toàn</div>
+            <div class="trust-text-desc">Thông tin được bảo mật</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer-container"></div>
+    
+    <script src="../JS/index.js"></script>
+    <script src="../JS/contact.js"></script>
+  </body>
+</html>

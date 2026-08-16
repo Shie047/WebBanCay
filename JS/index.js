@@ -58,7 +58,7 @@
                     <ul class="nav-links">
                         <li><a href="index.html" class="active">Trang chủ</a></li>
                         <li><a href="products.html">Sản phẩm</a></li>
-                        <li><a href="contact.html">Liên hệ</a></li>
+                        <li><a href="contact.html">Đặt hàng</a></li>
                     </ul>
                 </nav>
             `;
@@ -426,7 +426,6 @@
             renderProducts(globalPlantData.slice(0, 5), 'best-sellers', false);
             renderProducts(globalPlantData.slice(5, 13), 'new-arrivals', true);
         } catch (error) {
-            console.error(error);
             const bestSellers = document.getElementById('best-sellers');
             const newArrivals = document.getElementById('new-arrivals');
             const errMsg = '<p style="padding: 24px; text-align: center; color: rgba(45, 44, 44, 0.8);">Không thể tải dữ liệu sản phẩm. Vui lòng thử lại sau.</p>';
@@ -447,6 +446,53 @@
         }
     };
 
+    const setupOfferCards = () => {
+        const offerButtons = document.querySelectorAll('.offer-card button');
+        offerButtons.forEach(btn => {
+            const text = btn.textContent;
+            const match = text.match(/Nhập mã:\s*(.+)/);
+            if (match) {
+                const code = match[1].trim();
+                let savedCoupons = JSON.parse(localStorage.getItem('savedCoupons')) || [];
+                let usedCoupons = JSON.parse(localStorage.getItem('usedCoupons')) || [];
+
+                if (usedCoupons.includes(code)) {
+                    btn.textContent = "Đã sử dụng";
+                    btn.style.background = "#D8E6C3";
+                    btn.style.color = "#2E6213";
+                    btn.style.cursor = "not-allowed";
+                } else if (savedCoupons.includes(code)) {
+                    btn.textContent = "Đã lấy mã";
+                    btn.style.background = "#D8E6C3";
+                    btn.style.color = "#2E6213";
+                    btn.style.cursor = "not-allowed";
+                }
+
+                btn.addEventListener('click', () => {
+                    let currentSaved = JSON.parse(localStorage.getItem('savedCoupons')) || [];
+                    let currentUsed = JSON.parse(localStorage.getItem('usedCoupons')) || [];
+
+                    if (currentUsed.includes(code)) {
+                        alert(`Mã ${code} này bạn đã sử dụng rồi!`);
+                        return;
+                    }
+                    if (currentSaved.includes(code)) {
+                        alert(`Bạn đã lấy mã ${code} rồi!`);
+                        return;
+                    }
+
+                    currentSaved.push(code);
+                    localStorage.setItem('savedCoupons', JSON.stringify(currentSaved));
+                    alert(`Đã lấy thành công mã giảm giá: ${code}`);
+                    btn.textContent = "Đã lấy mã";
+                    btn.style.background = "#D8E6C3";
+                    btn.style.color = "#2E6213";
+                    btn.style.cursor = "not-allowed";
+                });
+            }
+        });
+    };
+
     window.renderHeader = renderHeader;
     window.renderFooter = renderFooter;
     window.renderAuthModals = renderAuthModals;
@@ -462,5 +508,6 @@
             setupSearchLogic();
         });
         setupMobileMenu();
+        setupOfferCards();
     });
 })();
