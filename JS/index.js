@@ -93,7 +93,6 @@
                             <li><a href="index.html">Trang chủ</a></li>
                             <li><a href="products.html">Danh sách sản phẩm</a></li>
                             <li><a href="cart.html">Giỏ hàng của bạn</a></li>
-                            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
                         </ul>
                     </div>
                 </footer>
