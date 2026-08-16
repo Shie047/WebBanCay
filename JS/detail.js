@@ -16,7 +16,7 @@
         }
 
         try {
-            const response = await fetch('./Json/DataPlant.json');
+            const response = await fetch('/api/plants');
             if (!response.ok) throw new Error('Error');
             const data = await response.json();
             

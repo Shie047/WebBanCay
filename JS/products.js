@@ -50,7 +50,7 @@
 
     const fetchAndInitProducts = async () => {
         try {
-            const response = await fetch('./Json/DataPlant.json');
+            const response = await fetch('/api/plants');
             if (!response.ok) throw new Error('Network error');
             allPlants = await response.json();
             

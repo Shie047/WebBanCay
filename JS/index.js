@@ -417,14 +417,94 @@
         });
     };
 
+    const setupSliders = () => {
+        const sliderIds = ['best-sellers', 'new-arrivals'];
+        
+        sliderIds.forEach(id => {
+            const slider = document.getElementById(id);
+            if (!slider) return;
+
+            slider.style.display = 'flex';
+            slider.style.overflowX = 'hidden';
+            slider.style.scrollBehavior = 'smooth';
+            slider.style.gap = '24px';
+            slider.style.padding = '10px 0';
+
+            Array.from(slider.children).forEach(child => {
+                child.style.flex = '0 0 260px';
+            });
+
+            const wrapper = document.createElement('div');
+            wrapper.style.position = 'relative';
+            slider.parentNode.insertBefore(wrapper, slider);
+            wrapper.appendChild(slider);
+
+            const prevBtn = document.createElement('button');
+            prevBtn.innerHTML = '&#10094;';
+            const nextBtn = document.createElement('button');
+            nextBtn.innerHTML = '&#10095;';
+
+            const btnStyle = "position: absolute; top: 50%; transform: translateY(-50%); background: #2E6213; color: white; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: 0.3s;";
+            
+            prevBtn.style.cssText = btnStyle + "left: -20px;";
+            nextBtn.style.cssText = btnStyle + "right: -20px;";
+
+            prevBtn.onmouseover = () => prevBtn.style.background = "#1f420c";
+            prevBtn.onmouseout = () => prevBtn.style.background = "#2E6213";
+            nextBtn.onmouseover = () => nextBtn.style.background = "#1f420c";
+            nextBtn.onmouseout = () => nextBtn.style.background = "#2E6213";
+
+            wrapper.appendChild(prevBtn);
+            wrapper.appendChild(nextBtn);
+
+            const cardWidth = 284;
+            let autoScrollInterval;
+
+            const startAutoScroll = () => {
+                autoScrollInterval = setInterval(() => {
+                    if (slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 10) {
+                        slider.scrollLeft = 0;
+                    } else {
+                        slider.scrollLeft += cardWidth;
+                    }
+                }, 3000);
+            };
+
+            const stopAutoScroll = () => clearInterval(autoScrollInterval);
+
+            startAutoScroll();
+
+            wrapper.addEventListener('mouseenter', stopAutoScroll);
+            wrapper.addEventListener('mouseleave', startAutoScroll);
+
+            prevBtn.addEventListener('click', () => {
+                if (slider.scrollLeft <= 0) {
+                    slider.scrollLeft = slider.scrollWidth;
+                } else {
+                    slider.scrollLeft -= cardWidth;
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 10) {
+                    slider.scrollLeft = 0;
+                } else {
+                    slider.scrollLeft += cardWidth;
+                }
+            });
+        });
+    };
+
     const fetchPlantData = async () => {
         try {
-            const response = await fetch('./Json/DataPlant.json');
+            const response = await fetch('/api/plants');
             if (!response.ok) throw new Error('Error');
             globalPlantData = await response.json(); 
             
-            renderProducts(globalPlantData.slice(0, 5), 'best-sellers', false);
-            renderProducts(globalPlantData.slice(5, 13), 'new-arrivals', true);
+            renderProducts(globalPlantData.slice(0, 10), 'best-sellers', false);
+            renderProducts(globalPlantData.slice(10, 20), 'new-arrivals', true);
+
+            setupSliders();
         } catch (error) {
             const bestSellers = document.getElementById('best-sellers');
             const newArrivals = document.getElementById('new-arrivals');
