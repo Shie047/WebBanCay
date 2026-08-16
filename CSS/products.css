@@ -21,7 +21,7 @@
 }
 
 .page-title {
-    font-size: 36px;
+    font-size: clamp(24px, 5vw, 36px);
     font-weight: 600;
     color: #2E6213;
     margin-bottom: 8px;
@@ -58,8 +58,13 @@
     margin-bottom: 16px;
 }
 
+.section-header {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .section-header h2 {
-    font-size: 32px;
+    font-size: clamp(20px, 4vw, 32px);
     color: #5BA503;
     font-weight: 600;
 }
@@ -155,9 +160,9 @@
 
 .btn-search-filter, .btn-clear-filter {
     width: 100%;
-    padding: 16px;
+    padding: 14px;
     border-radius: 16px;
-    font-size: 20px;
+    font-size: clamp(15px, 3vw, 20px);
     font-weight: 600;
     cursor: pointer;
     transition: 0.3s;
@@ -198,7 +203,7 @@
 }
 
 .promo-large {
-    font-size: 48px;
+    font-size: clamp(32px, 7vw, 48px);
     color: rgba(45, 44, 44, 0.8);
     font-weight: 500;
     margin: 8px 0;
@@ -255,7 +260,40 @@
 }
 
 @media screen and (max-width: 992px) {
+    .products-page-wrapper {
+        padding: 24px;
+    }
     .products-layout {
         grid-template-columns: 1fr;
+    }
+    .sidebar-filter {
+        order: 2;
+    }
+    .main-products {
+        order: 1;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .products-page-wrapper {
+        padding: 16px;
+    }
+    .product-category-section {
+        padding: 16px;
+    }
+    .product-list-scroll .product-card {
+        min-width: 200px;
+    }
+    .filter-box {
+        padding: 20px 16px;
+    }
+    .filter-group h3 {
+        font-size: 18px;
+    }
+    .radio-label {
+        font-size: 14px;
+    }
+    .policy-item p {
+        font-size: 13px;
     }
 }

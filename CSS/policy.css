@@ -9,7 +9,7 @@
 }
 
 .policy-title {
-    font-size: 36px;
+    font-size: clamp(24px, 6vw, 36px);
     font-weight: 700;
     color: #2E6213;
     margin-bottom: 8px;
@@ -60,8 +60,21 @@
         padding: 24px;
         margin: 16px;
     }
-    
-    .policy-title {
-        font-size: 28px;
+}
+
+@media screen and (max-width: 480px) {
+    .policy-page-wrapper {
+        padding: 16px;
+        margin: 12px;
+        border-radius: 16px;
+    }
+    .policy-content h3 {
+        font-size: 20px;
+        margin-top: 24px;
+    }
+    .policy-content p,
+    .policy-content li {
+        font-size: 14px;
+        line-height: 1.7;
     }
 }

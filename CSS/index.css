@@ -15,6 +15,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
     padding: 16px 60px;
     background-color: #FDF8F2;
 }
@@ -46,6 +48,9 @@ body {
     border-radius: 20px;
     padding: 4px 16px;
     width: 400px;
+    max-width: 100%;
+    flex: 1 1 240px;
+    min-width: 0;
     background: #fff;
 }
 
@@ -171,10 +176,11 @@ body {
     background-image: url('../Img/banner.png');
     background-color: #E9F1D7;
     background-size: cover;
+    background-position: center;
     border-radius: 24px;
-    height: 1000px;
+    height: clamp(280px, 60vw, 1000px);
     display: flex;
-    padding: 48px;
+    padding: clamp(20px, 5vw, 48px);
 }
 
 .btn-explore {
@@ -200,9 +206,14 @@ body {
     margin-bottom: 8px;
 }
 
+.section-header {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .section-header h2 {
     color: #5BA503;
-    font-size: 32px;
+    font-size: clamp(22px, 4vw, 32px);
 }
 
 .view-all {
@@ -316,7 +327,7 @@ body {
 }
 
 .title-large {
-    font-size: 36px;
+    font-size: clamp(24px, 5vw, 36px);
     margin-bottom: 32px;
 }
 
@@ -331,7 +342,7 @@ body {
     background-size: cover;
     background-position: center;
     border-radius: 24px;
-    height: 200px;
+    height: clamp(160px, 22vw, 200px);
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -345,7 +356,7 @@ body {
 }
 
 .offer-text h3 {
-    font-size: 48px;
+    font-size: clamp(28px, 6vw, 48px);
     line-height: 1;
     margin: 8px 0;
 }
@@ -380,7 +391,7 @@ body {
     background-color: #5BA503;
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: clamp(200px, 35vw, 300px);
     border-radius: 24px;
 }
 
@@ -548,6 +559,7 @@ body {
     padding: 32px 24px;
     gap: 24px;
     width: 490px;
+    max-width: 92vw;
     max-height: 90vh;
     overflow-y: auto;
     background: #FFFFFF;
@@ -836,5 +848,40 @@ body {
     .header-actions { display: none; }
     .menu-toggle { display: block; }
     .main-nav { display: none; }
+    .main-nav.active,
+    .main-nav.open,
+    .main-nav.show {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+    .main-nav.active .nav-links,
+    .main-nav.open .nav-links,
+    .main-nav.show .nav-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .btn-category { width: 100%; text-align: center; }
     .product-grid { grid-template-columns: 1fr; }
+    .offer-text h3 { font-size: 36px; }
+}
+
+@media screen and (max-width: 480px) {
+    .header-top,
+    .main-nav,
+    .main-content,
+    .site-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    .logo-area { font-size: 16px; gap: 8px; }
+    .logo-img { width: 44px; height: 44px; }
+    .search-bar { flex-basis: 100%; order: 3; }
+    .hero-banner { padding: 20px; border-radius: 16px; }
+    .btn-explore { padding: 12px 20px; font-size: 15px; }
+    .auth-box { padding: 24px 16px; }
+    .auth-title { font-size: 26px; }
+    .social-group { flex-direction: column; }
+    .site-footer { padding: 32px 16px; gap: 32px; }
 }
